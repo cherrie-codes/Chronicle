@@ -1,0 +1,10 @@
+chronicle
+dice
+reader
+hello
+watcher
+watcher[0-9]
+watcher[0-9][0-9]
+*.rec
+*.log
+data.txt
