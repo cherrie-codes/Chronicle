@@ -19,7 +19,7 @@ A record and replay debugger for Linux (x86-64), built in C++ with ptrace.
 Exit codes: 0 = success, 1 = usage error, 2 = divergence found.
 
 ## Limitations
-- x86-64 Linux only
+- x86-64 Linux only.
 - Single process, no threads
 - Tracks open, close, read, write, getrandom, clock_gettime, getpid
 - Programs run without command line arguments
