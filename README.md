@@ -1,7 +1,7 @@
 cat > README.md << 'EOF'
 # Chronicle
 
-A record and replay debugger for Linux (x86-64), built in C++ with ptrace.
+A record and replay debugger for Linux (x86-64) , built in C++ with ptrace.
 
 ## What it does
 - **Record**: runs a program and saves the kernel's answers (file reads, random numbers, time, process ID)
