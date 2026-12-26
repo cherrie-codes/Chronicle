@@ -1,4 +1,4 @@
-cat > README.md << 'EOF'
+
 # Chronicle
 
 A record and replay debugger for Linux (x86-64) , built in C++ with ptrace.
